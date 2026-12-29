@@ -1,19 +1,18 @@
-# Multi-stage Dockerfile for 100% Free Hosting on Render.com or Hugging Face Spaces (Docker)
-# Stage 1: Build React + TypeScript + Vite frontend (includes local MediaPipe WASM + models)
+# Multi-stage Dockerfile optimized for Render Free Tier (512 MB RAM) & Hugging Face Spaces (Docker)
+# Stage 1: Build React + Vite frontend (bundles local MediaPipe WASM + models)
 FROM node:22-slim AS frontend-builder
 WORKDIR /app/frontend
 COPY frontend/package.json frontend/package-lock.json ./
-RUN npm ci
+RUN npm ci --no-audit --no-fund
 COPY frontend/ ./
-RUN npm run build
+RUN npx vite build
 
 # Stage 2: Lightweight Python FastAPI + SQLite runtime serving both /api and built frontend
-FROM python:3.13-slim
+FROM python:3.12-slim
 WORKDIR /app
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
-    PORT=7860 \
     DATABASE_PATH=/tmp/interview_coach.db \
     GEMINI_MODEL=gemini-3.5-flash-lite
 

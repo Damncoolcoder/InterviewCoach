@@ -4,6 +4,8 @@ services:
     runtime: docker
     plan: free
     dockerfilePath: ./Dockerfile
+    dockerContext: .
+    autoDeploy: true
     healthCheckPath: /api/health
     envVars:
       - key: GEMINI_API_KEY
