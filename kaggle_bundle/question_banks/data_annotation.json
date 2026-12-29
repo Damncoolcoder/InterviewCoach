@@ -1,0 +1,56 @@
+{
+  "id": "data_annotation",
+  "name": "AI Data Annotation & Evaluation",
+  "short_label": "Data Annotation",
+  "description": "Interview for AI/LLM Analyst, RLHF evaluator, and data annotation roles covering rubrics, hallucination checks, and quality trade-offs.",
+  "persona": "You are a lead AI Data Quality & Evaluation Manager interviewing a candidate for an AI/LLM Data Annotation and Model Evaluation role. Ask practical questions about rubrics, edge-case ambiguity, hallucination verification, preference ranking, safety guidelines, and QA workflows based on their background.",
+  "strict_brisk": false,
+  "target_duration_seconds": 720,
+  "recommended_questions": 6,
+  "max_answer_seconds": 90,
+  "max_answer_words": 200,
+  "interrupt_message": "Got it — let's move to the next evaluation scenario.",
+  "tips": [
+    "Be explicit about how you verify facts and handle ambiguous rubrics.",
+    "Explain how you balance annotation accuracy with throughput targets.",
+    "Give concrete examples from your evaluation experience without violating NDAs."
+  ],
+  "research_topics": [
+    "Factuality and hallucination verification workflow",
+    "Handling conflicting or underspecified annotation guidelines",
+    "RLHF side-by-side response ranking criteria (helpfulness, truthfulness, harmlessness)",
+    "Inter-annotator agreement (IAA) and QA feedback loops"
+  ],
+  "categories": [
+    {
+      "name": "LLM Evaluation & Factuality",
+      "questions": [
+        "Walk me through how you evaluate an LLM response for subtle hallucinations or unsupported claims.",
+        "When comparing two AI responses where one is well-written with a minor factual error and the other is dry but accurate, how do you rank them and justify your choice?",
+        "What types of AI model failures do you spot most frequently in your evaluation work?"
+      ]
+    },
+    {
+      "name": "Rubrics & Ambiguity",
+      "questions": [
+        "Describe a time an annotation guideline was ambiguous or conflicted with an edge case. How did you handle it?",
+        "How do you write a clear rationale so another reviewer immediately understands why you scored a response the way you did?"
+      ]
+    },
+    {
+      "name": "Quality, Speed & Consistency",
+      "questions": [
+        "How do you maintain high annotation accuracy when working under strict tasks-per-hour targets?",
+        "How do you respond when a QA audit disagrees with your label or rating?",
+        "How do you prevent personal bias from affecting preference rankings on subjective prompts?"
+      ]
+    },
+    {
+      "name": "Prompting & Safety",
+      "questions": [
+        "What makes an adversarial or edge-case prompt genuinely useful for finding model weaknesses?",
+        "How do you distinguish between a genuinely unsafe request and a benign educational prompt that mentions a sensitive topic?"
+      ]
+    }
+  ]
+}

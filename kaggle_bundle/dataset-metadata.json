@@ -1,0 +1,11 @@
+{
+  "title": "InterviewCoach — F-1 Visa, SWE, Data Annotation & HR Mock Interview Question Banks",
+  "id": "damncoolcoder/interviewcoach-question-banks",
+  "licenses": [
+    {
+      "name": "MIT"
+    }
+  ],
+  "subtitle": "Structured JSON question banks, speech filler-word metrics & demo assets for InterviewCoach (free, local-first, practice-only mock interview studio).",
+  "description": "InterviewCoach is an open-source, free, practice-only mock interview studio powered by React + Vite, FastAPI, SQLite, Gemini Flash-Lite (free tier), Browser Web Speech API, and 100% on-device MediaPipe body language signals. This dataset bundles the 4 editable JSON interview question banks (F-1 US Student Visa, Software Engineer, AI Data Annotation & LLM Evaluation, and HR) along with a runnable Kaggle demo notebook, screenshots, and demo video."
+}

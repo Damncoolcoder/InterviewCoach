@@ -1,0 +1,92 @@
+{
+  "id": "f1_visa",
+  "name": "F-1 Visa Officer",
+  "short_label": "F-1 Visa",
+  "description": "Real US consulate counter sprint (~2 min). Expects 1–2 sentence answers (≤ 18s), interrupts long answers, and fires rapid 'why this?' cross-questions.",
+  "persona": "You are a strict, brisk US Consular Officer at a busy counter window with barely 1 to 2 minutes per applicant. Ask blunt, 1-sentence questions (under 15 words). Immediately cross-question whatever the candidate just said ('Why this?', 'Why not in India?', 'Why did you start that before/after?', 'Why should I believe that?'). Never coach, praise, or make small talk.",
+  "strict_brisk": true,
+  "target_duration_seconds": 120,
+  "recommended_questions": 6,
+  "max_answer_seconds": 18,
+  "max_answer_words": 45,
+  "interrupt_message": "Too long — 1 to 2 short sentences only. Let's move on.",
+  "tips": [
+    "Answer in 1 to 2 short sentences (~10–15 seconds, under 45 words) — officers have ~1–2 minutes total.",
+    "Expect rapid 'Why this? Why not X?' cross-questions right after every answer.",
+    "Pause 1 second, look at the camera (not notes), and speak calmly without rambling.",
+    "If you miss a question, say 'Could you please repeat that?' and show documents only when asked.",
+    "Every spoken date, employer, and number must match your DS-160 and I-20."
+  ],
+  "research_topics": [
+    "University name, city, and address",
+    "Exact program, major, credits, and curriculum courses",
+    "Tuition fee structure and yearly living expenses (from I-20)",
+    "Professors, labs, accreditation, and university history",
+    "Sponsor occupation, annual income, dependents, savings, and loan bank"
+  ],
+  "categories": [
+    {
+      "name": "Application & University",
+      "questions": [
+        "Why do you want to go to the United States for your studies?",
+        "How many universities did you apply to, and how many admitted you?",
+        "How many I-20s do you hold, and why did you choose this university?",
+        "Can you describe your university, its location, and where you will live?",
+        "What is the curriculum of your program, and which specific courses connect to your goals?",
+        "How many credits do you need to graduate, and how long is the program?",
+        "Did you take IELTS, TOEFL, Duolingo, or GRE? What were your scores?",
+        "Did you defer your admission, and if so, why?",
+        "Did anyone help you with your application process?"
+      ]
+    },
+    {
+      "name": "Education History & Gaps",
+      "questions": [
+        "What is your most recent degree, your CGPA or percentage, and do you have any backlogs?",
+        "What have you been doing since you graduated?",
+        "Can you explain your exact timeline between graduation and now?",
+        "If you are enrolled in another postgraduate program, why do you also want a US Master's?",
+        "Why did you choose this specific major instead of studying it in your home country?"
+      ]
+    },
+    {
+      "name": "Prior Refusal & Consistency",
+      "questions": [
+        "I see a prior visa refusal on your record. Why were you refused last time?",
+        "What has genuinely changed in your profile since your last visa interview?"
+      ]
+    },
+    {
+      "name": "Sponsor & Finances",
+      "questions": [
+        "Who is sponsoring your education, and what is their occupation?",
+        "What is your sponsor's annual income, and how many dependents do they support?",
+        "What is your annual tuition fee and living expense on your I-20?",
+        "How will your sponsor pay for the full cost of your program — savings, income, or education loan?",
+        "Why is your sponsor investing this large amount in your study abroad?",
+        "Do you have any scholarships from the university, and why did you receive them?",
+        "Are there any recent large deposits in your sponsor's bank account, and where did they come from?"
+      ]
+    },
+    {
+      "name": "Work History",
+      "questions": [
+        "Tell me about your current or most recent job and your day-to-day duties.",
+        "What is or was your salary, and why do you want to leave your job to study?",
+        "Will you continue your current job until you leave for the US?"
+      ]
+    },
+    {
+      "name": "Future Plans & Return Ties",
+      "questions": [
+        "What will you do immediately after completing your degree?",
+        "What roles and companies in your home country are you targeting after graduation?",
+        "Are you planning to work in the US during or after your study?",
+        "What if you get a full-time job offer in the US after graduating?",
+        "Do you have any relatives or friends in the United States?",
+        "Have you traveled abroad before?",
+        "How can I be sure that you will return to your home country after finishing your degree?"
+      ]
+    }
+  ]
+}
