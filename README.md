@@ -3,7 +3,8 @@
 [![CI](https://github.com/Damncoolcoder/InterviewCoach/actions/workflows/ci.yml/badge.svg)](https://github.com/Damncoolcoder/InterviewCoach/actions/workflows/ci.yml)
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Damncoolcoder/InterviewCoach)
 
-**Live Showcase & Demo:** https://damncoolcoder.github.io/InterviewCoach/
+- **Live Deployed App (Free Render):** https://interview-coach-6s3w.onrender.com
+- **Live Demo & Screenshots Showcase (GitHub Pages):** https://damncoolcoder.github.io/InterviewCoach/
 
 InterviewCoach is a 100% free, local-first, **practice-only** mock interview web app built with **React + TypeScript + Vite**, **Python FastAPI**, **SQLite**, **Gemini Flash-Lite (`gemini-3.5-flash-lite` free tier)**, **Browser Web Speech API**, and **on-device MediaPipe**.
 
