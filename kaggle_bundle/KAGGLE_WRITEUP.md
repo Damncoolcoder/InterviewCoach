@@ -1,7 +1,8 @@
 # InterviewCoach — Free, Practice-Only Mock Interview Studio (F-1 Visa, SWE, Data Annotation, HR)
 
+**Live Deployed App (Free Render):** https://interview-coach-6s3w.onrender.com  
 **GitHub Repo:** https://github.com/Damncoolcoder/InterviewCoach  
-**Live Showcase & Demo:** https://damncoolcoder.github.io/InterviewCoach/  
+**Live Showcase & Demo Video:** https://damncoolcoder.github.io/InterviewCoach/  
 **1-Click Free Deploy (Render):** https://render.com/deploy?repo=https://github.com/Damncoolcoder/InterviewCoach
 
 ## Overview
