@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>InterviewCoach — Free, Practice-Only Mock Interview Studio</title>
+    <style>
+      :root {
+        --bg: #0b1120;
+        --card: #111827;
+        --border: #1f2937;
+        --ink: #f8fafc;
+        --muted: #94a3b8;
+        --accent: #3b82f6;
+        --green: #10b981;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.6;
+      }
+      .wrap { max-width: 1080px; margin: 0 auto; padding: 36px 20px 64px; }
+      .pill {
+        display: inline-block;
+        padding: 4px 12px;
+        border-radius: 999px;
+        background: rgba(16, 185, 129, 0.14);
+        border: 1px solid rgba(16, 185, 129, 0.45);
+        color: #6ee7b7;
+        font-size: 0.78rem;
+        font-weight: 600;
+      }
+      h1 { font-size: 2.3rem; margin: 12px 0 10px; letter-spacing: -0.02em; }
+      .lead { color: var(--muted); font-size: 1.05rem; max-width: 760px; margin: 0 0 22px; }
+      .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 30px; }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 11px 18px;
+        border-radius: 10px;
+        font-weight: 600;
+        text-decoration: none;
+        font-size: 0.92rem;
+      }
+      .btn-primary { background: var(--accent); color: #fff; }
+      .btn-green { background: var(--green); color: #022c22; }
+      .btn-ghost { background: var(--card); color: var(--ink); border: 1px solid var(--border); }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 20px;
+        margin-bottom: 24px;
+      }
+      video, img {
+        width: 100%;
+        border-radius: 10px;
+        border: 1px solid var(--border);
+        display: block;
+      }
+      .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+      @media (max-width: 780px) { .grid { grid-template-columns: 1fr; } }
+      .cap { font-size: 0.85rem; color: var(--muted); margin-top: 8px; }
+      ul { color: var(--muted); padding-left: 20px; }
+      code { background: #1e293b; padding: 2px 6px; border-radius: 6px; color: #e2e8f0; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <span class="pill">100% Free · Open Source · Practice-Only Studio</span>
+      <h1>InterviewCoach</h1>
+      <p class="lead">
+        A free, local-first mock interview studio for <strong>F-1 US Student Visa</strong>,
+        <strong>Software Engineer</strong>, <strong>AI Data Annotation</strong>, and
+        <strong>HR</strong> interviews — powered by React + Vite, FastAPI, SQLite, Gemini
+        Flash-Lite (free tier), Browser Web Speech API, and 100% on-device MediaPipe body-language
+        signals.
+      </p>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="https://render.com/deploy?repo=https://github.com/Damncoolcoder/InterviewCoach" target="_blank" rel="noreferrer">
+          Deploy Free on Render (1-Click)
+        </a>
+        <a class="btn btn-green" href="https://github.com/Damncoolcoder/InterviewCoach" target="_blank" rel="noreferrer">
+          View GitHub Repository
+        </a>
+        <a class="btn btn-ghost" href="https://github.com/Damncoolcoder/InterviewCoach/tree/main/kaggle_bundle" target="_blank" rel="noreferrer">
+          Kaggle Notebook &amp; Question Banks
+        </a>
+      </div>
+
+      <div class="card">
+        <h2 style="margin-top: 0">Interactive Product Demo Video</h2>
+        <video controls autoplay muted loop playsinline poster="screenshots/01_mock_interview_setup.png">
+          <source src="demo.mp4" type="video/mp4" />
+        </video>
+        <p class="cap">
+          Walkthrough across Mock Interview Setup, Visa Expert Coach, DS-160/Resume Red-Flag Audit,
+          60-Second Rapid-Fire Drill (0 API calls), Editable JSON Question Banks, and Dark-Mode
+          History &amp; Progress.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2 style="margin-top: 0">Screenshots Gallery</h2>
+        <div class="grid">
+          <div>
+            <img src="screenshots/01_mock_interview_setup.png" alt="Mock Interview Setup" />
+            <div class="cap">1. Mock Interview Studio — 4 modes, Profile Vault, Pre-Flight Check &amp; F-1 Checklist</div>
+          </div>
+          <div>
+            <img src="screenshots/02_visa_expert_coach.png" alt="Visa Expert Coach" />
+            <div class="cap">2. Visa Expert Coach — Ultra-short 1–2 sentence human answers, rapid cross-questions &amp; Flashcards</div>
+          </div>
+          <div>
+            <img src="screenshots/03_red_flag_audit.png" alt="Red-Flag Audit" />
+            <div class="cap">3. DS-160 / Resume Red-Flag &amp; Timeline Consistency Audit</div>
+          </div>
+          <div>
+            <img src="screenshots/04_rapid_fire_drill.png" alt="60s Rapid-Fire Drill" />
+            <div class="cap">4. 60-Second Rapid-Fire Counter Drill (0 Gemini API calls)</div>
+          </div>
+          <div>
+            <img src="screenshots/05_question_banks.png" alt="Editable Question Banks" />
+            <div class="cap">5. Editable JSON Question Banks for every mode</div>
+          </div>
+          <div>
+            <img src="screenshots/06_dark_mode_history.png" alt="History and Dark Mode" />
+            <div class="cap">6. Dark Mode, Practice Streak, Interview Countdown &amp; SQLite JSON Backup</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 style="margin-top: 0">Deploy Your Own Free Live Instance (2 Minutes)</h2>
+        <ul>
+          <li>
+            <strong>Render.com (Free Docker Web Service):</strong> Click <em>Deploy Free on Render</em>
+            above and add your free <code>GEMINI_API_KEY</code> from Google AI Studio as a private environment variable.
+          </li>
+          <li>
+            <strong>Hugging Face Spaces (Free Docker, 16 GB RAM, No Card):</strong> Create a Docker
+            Space pointing to this repo's <code>Dockerfile</code> (port <code>7860</code>) and set
+            <code>GEMINI_API_KEY</code> in Space Secrets.
+          </li>
+          <li>
+            <strong>Run Locally:</strong> Clone the repo, add <code>GEMINI_API_KEY</code> to
+            <code>backend/.env</code>, and double-click <code>start_interview_coach.bat</code>.
+          </li>
+        </ul>
+      </div>
+    </div>
+  </body>
+</html>
