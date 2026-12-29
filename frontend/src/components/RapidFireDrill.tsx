@@ -10,7 +10,6 @@ import {
   Volume2,
   Zap,
 } from "lucide-react";
-import { useMicLevel } from "../hooks/useMicLevel";
 import { useVoiceInterview } from "../hooks/useVoiceInterview";
 import type { QuestionBank } from "../types";
 
@@ -67,8 +66,6 @@ export function RapidFireDrill({ modes, onCoachQuestion }: RapidFireDrillProps) 
     interruptMessage: "",
     onTranscriptUpdate: (txt) => setDraft(txt),
   });
-
-  const micLevel = useMicLevel(voice.isListening);
 
   const commitCurrentAndAdvance = (timedOut: boolean) => {
     voice.stopListening();
@@ -296,11 +293,14 @@ export function RapidFireDrill({ modes, onCoachQuestion }: RapidFireDrillProps) 
                 </button>
               )}
               {voice.isListening && (
-                <span className="row-gap subtle" style={{ gap: 6 }}>
-                  Mic:
-                  <span className="mic-meter-track">
-                    <span className="mic-meter-fill" style={{ width: `${micLevel}%` }} />
-                  </span>
+                <span
+                  className={`badge ${
+                    voice.speechStatus === "hearing_speech" ? "badge-success" : "badge-accent"
+                  }`}
+                >
+                  {voice.speechStatus === "hearing_speech"
+                    ? "Hearing voice…"
+                    : "Mic ready — speak now"}
                 </span>
               )}
             </div>

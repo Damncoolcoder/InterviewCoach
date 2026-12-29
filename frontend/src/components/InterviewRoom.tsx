@@ -17,7 +17,6 @@ import {
 } from "lucide-react";
 import { useAudioSelfPlayback } from "../hooks/useAudioSelfPlayback";
 import { useBodyLanguage } from "../hooks/useBodyLanguage";
-import { useMicLevel } from "../hooks/useMicLevel";
 import { useVoiceInterview } from "../hooks/useVoiceInterview";
 import type { BodyLanguageSummary, QuestionBank, SessionResponse } from "../types";
 
@@ -62,7 +61,8 @@ export function InterviewRoom({
   const [questionStartMs, setQuestionStartMs] = useState<number>(Date.now());
   const [interruptBanner, setInterruptBanner] = useState<string | null>(null);
   const [autoListenAfterSpeak, setAutoListenAfterSpeak] = useState<boolean>(true);
-  const [recordSelfAudio, setRecordSelfAudio] = useState<boolean>(true);
+  // Default OFF so MediaRecorder never fights Chrome's SpeechRecognition for the Windows microphone
+  const [recordSelfAudio, setRecordSelfAudio] = useState<boolean>(false);
   const [oneSecPauseCue, setOneSecPauseCue] = useState<boolean>(Boolean(modeBank?.strict_brisk));
   const [pausingBeforeMic, setPausingBeforeMic] = useState<boolean>(false);
   const [showWebcamPanel, setShowWebcamPanel] = useState<boolean>(
@@ -104,7 +104,6 @@ export function InterviewRoom({
     onInterrupted: (reason) => setInterruptBanner(reason),
   });
 
-  const micLevel = useMicLevel(isVoiceMode && voice.isListening);
   const audioPlayback = useAudioSelfPlayback();
 
   // Mirror voice listening state to local-only MediaRecorder for self-playback
@@ -549,13 +548,30 @@ export function InterviewRoom({
                 )}
 
                 {voice.isListening && (
-                  <span className="row-gap subtle" style={{ gap: 6 }} title="Live local microphone level">
-                    Mic:
-                    <span className="mic-meter-track">
-                      <span className="mic-meter-fill" style={{ width: `${micLevel}%` }} />
-                    </span>
+                  <span
+                    className={`badge ${
+                      voice.speechStatus === "hearing_speech" ? "badge-success" : "badge-accent"
+                    }`}
+                  >
+                    {voice.speechStatus === "hearing_speech"
+                      ? "Hearing voice…"
+                      : voice.speechStatus === "audio_ready"
+                      ? "Mic ready — speak now"
+                      : "Starting mic…"}
                   </span>
                 )}
+
+                <select
+                  className="select"
+                  style={{ width: 92, padding: "4px 6px", fontSize: "0.78rem" }}
+                  value={voice.recognitionLang}
+                  onChange={(e) => voice.setRecognitionLang(e.target.value)}
+                  title="Speech recognition accent"
+                >
+                  <option value="en-IN">en-IN</option>
+                  <option value="en-US">en-US</option>
+                  <option value="en-GB">en-GB</option>
+                </select>
               </div>
 
               <div className="row-gap">
