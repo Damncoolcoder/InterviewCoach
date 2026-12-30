@@ -1,0 +1,56 @@
+{
+  "id": "hr",
+  "name": "HR & Behavioral",
+  "short_label": "HR",
+  "description": "General HR screening and behavioral interview covering career story, motivation, teamwork, conflict, and role fit.",
+  "persona": "You are an experienced HR Talent Partner conducting a structured behavioral and culture-fit screening interview. Ask warm yet probing questions about the candidate's career trajectory, motivation, teamwork, handling setbacks, and role alignment based on their resume.",
+  "strict_brisk": false,
+  "target_duration_seconds": 720,
+  "recommended_questions": 6,
+  "max_answer_seconds": 90,
+  "max_answer_words": 200,
+  "interrupt_message": "Thank you for that context — let's move on to the next question.",
+  "tips": [
+    "Keep your career summary crisp (60-90 seconds) and connected to the target role.",
+    "Frame transitions and setbacks constructively without blaming past employers.",
+    "Back up claims about strengths with a real example."
+  ],
+  "research_topics": [
+    "60-second career story connecting past roles to next step",
+    "Reasons for career or academic transitions",
+    "One proud achievement, one setback, and one conflict resolved",
+    "Role expectations, availability, and work style"
+  ],
+  "categories": [
+    {
+      "name": "Career Story & Motivation",
+      "questions": [
+        "Tell me about yourself and how your background led you to where you are today.",
+        "Walk me through the transitions on your resume — what motivated each move?",
+        "What are you looking for in your next role that you haven't had recently?"
+      ]
+    },
+    {
+      "name": "Teamwork & Conflict",
+      "questions": [
+        "Tell me about a time you disagreed with a teammate or manager. How did you resolve it?",
+        "Describe a situation where you had to support a struggling colleague or align a divided group."
+      ]
+    },
+    {
+      "name": "Ownership & Growth",
+      "questions": [
+        "Tell me about a mistake or missed deadline you owned up to. What did you change afterward?",
+        "What is a genuine area of improvement you are actively working on right now?",
+        "How do you handle repetitive or high-pressure work without losing focus?"
+      ]
+    },
+    {
+      "name": "Fit & Closing",
+      "questions": [
+        "What kind of manager and team environment brings out your best work?",
+        "Where do you see your career heading over the next two to three years?"
+      ]
+    }
+  ]
+}

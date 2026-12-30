@@ -1,0 +1,57 @@
+{
+  "id": "software_engineer",
+  "name": "Software Engineer",
+  "short_label": "Software Engineer",
+  "description": "Technical & behavioral SWE interview probing projects from your resume, debugging, architecture trade-offs, and code quality.",
+  "persona": "You are a senior staff software engineer conducting a realistic mock interview. Ask clear, focused technical and behavioral questions grounded in the candidate's resume and previous answers. Probe concrete trade-offs, failure modes, metrics, and personal ownership.",
+  "strict_brisk": false,
+  "target_duration_seconds": 900,
+  "recommended_questions": 6,
+  "max_answer_seconds": 120,
+  "max_answer_words": 250,
+  "interrupt_message": "Let's pause there so we can dig into the next part.",
+  "tips": [
+    "Use STAR (Situation, Task, Action, Result) for behavioral questions.",
+    "Explain your personal contribution ('I built...') rather than only 'we'.",
+    "Call out trade-offs, edge cases, and how you tested your work."
+  ],
+  "research_topics": [
+    "Architecture of your top 2 resume projects",
+    "Hardest bug you debugged and root cause",
+    "API design, database indexing, and caching trade-offs",
+    "Testing strategy and production incident handling"
+  ],
+  "categories": [
+    {
+      "name": "Resume & Project Deep-Dive",
+      "questions": [
+        "Walk me through the most technically challenging project on your resume and your exact role in it.",
+        "If you had to redesign that project today from scratch, what would you change first and why?",
+        "What was the hardest bug or production failure you diagnosed on a recent project?"
+      ]
+    },
+    {
+      "name": "System Design & Trade-Offs",
+      "questions": [
+        "How would you design a rate-limited API service that handles sudden traffic spikes reliably?",
+        "When would you choose SQLite or PostgreSQL over a NoSQL database, and what trade-offs matter most?",
+        "How do you decide when to add caching, and how do you avoid stale data bugs?"
+      ]
+    },
+    {
+      "name": "Engineering Craft & Debugging",
+      "questions": [
+        "How do you approach debugging an intermittent issue that only reproduces under load?",
+        "How do you balance writing thorough automated tests against tight delivery deadlines?",
+        "Describe a code review where you received tough feedback or pushed back on a technical decision."
+      ]
+    },
+    {
+      "name": "Collaboration & Ownership",
+      "questions": [
+        "Tell me about a time requirements changed mid-sprint. How did you adapt?",
+        "How do you ramp up quickly on an unfamiliar codebase with sparse documentation?"
+      ]
+    }
+  ]
+}
